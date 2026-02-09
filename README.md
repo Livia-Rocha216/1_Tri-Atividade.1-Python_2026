@@ -1,0 +1,1 @@
+# 1_Tri-Atividade.1-Python_2026
